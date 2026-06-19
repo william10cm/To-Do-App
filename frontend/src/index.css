@@ -1,0 +1,111 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #18212f;
+  background: #eef2f6;
+  line-height: 1.5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+a {
+  color: #0f5e9c;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.button {
+  align-items: center;
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+  display: inline-flex;
+  font-weight: 700;
+  justify-content: center;
+  min-height: 42px;
+  padding: 0 16px;
+  transition: background-color 160ms ease, color 160ms ease, opacity 160ms ease;
+  white-space: nowrap;
+}
+
+.button:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.button-primary {
+  background: #1769aa;
+  color: #ffffff;
+}
+
+.button-primary:hover:not(:disabled) {
+  background: #0d4f86;
+}
+
+.button-secondary {
+  background: #e7ebef;
+  color: #243244;
+}
+
+.button-secondary:hover:not(:disabled) {
+  background: #d6dde5;
+}
+
+.button-danger {
+  background: #b93636;
+  color: #ffffff;
+}
+
+.button-danger:hover:not(:disabled) {
+  background: #982b2b;
+}
+
+.form-label {
+  color: #344255;
+  display: block;
+  font-size: 0.94rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.form-input {
+  background: #ffffff;
+  border: 1px solid #c5cfda;
+  border-radius: 6px;
+  color: #18212f;
+  min-height: 42px;
+  padding: 10px 12px;
+  width: 100%;
+}
+
+.form-input:focus {
+  border-color: #1769aa;
+  box-shadow: 0 0 0 3px rgba(23, 105, 170, 0.15);
+  outline: none;
+}
+
+.message {
+  border-radius: 6px;
+  font-weight: 700;
+  margin: 16px 0;
+  padding: 12px 14px;
+}
+
+.message-error {
+  background: #fde8e8;
+  color: #8a2222;
+}

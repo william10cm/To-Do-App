@@ -1,0 +1,64 @@
+.todo-item {
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid #d9e0e7;
+  border-radius: 6px;
+  display: grid;
+  gap: 12px;
+  grid-template-columns: auto 1fr auto;
+  min-height: 62px;
+  padding: 12px;
+}
+
+.todo-item-completed .todo-title {
+  color: #748196;
+  text-decoration: line-through;
+}
+
+.todo-checkbox {
+  accent-color: #277a47;
+  height: 20px;
+  width: 20px;
+}
+
+.todo-title {
+  color: #18212f;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.todo-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.todo-edit-form {
+  align-items: center;
+  display: grid;
+  gap: 10px;
+  grid-column: 2 / 4;
+  grid-template-columns: 1fr auto;
+}
+
+.todo-edit-input {
+  min-width: 0;
+}
+
+@media (max-width: 680px) {
+  .todo-item {
+    align-items: start;
+    grid-template-columns: auto 1fr;
+  }
+
+  .todo-actions {
+    grid-column: 2;
+    justify-content: flex-start;
+  }
+
+  .todo-edit-form {
+    grid-column: 2;
+    grid-template-columns: 1fr;
+  }
+}

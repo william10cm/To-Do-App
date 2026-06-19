@@ -1,0 +1,16 @@
+.todo-form {
+  border-bottom: 1px solid #d9e0e7;
+  padding-bottom: 22px;
+}
+
+.todo-form-row {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: 1fr auto;
+}
+
+@media (max-width: 560px) {
+  .todo-form-row {
+    grid-template-columns: 1fr;
+  }
+}
